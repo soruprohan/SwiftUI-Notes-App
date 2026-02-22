@@ -105,7 +105,7 @@ subcollection of notes.
 
 Full application simulation video:
 
-[Watch the Demo Video](PASTE_YOUR_VIDEO_LINK_HERE)
+[Watch the Demo Video](https://youtu.be/C-fQuAuIqAk)
 
 ------------------------------------------------------------------------
 
